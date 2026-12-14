@@ -1,0 +1,5 @@
+{
+    "stream_name": "obci_eeg1",
+    "channels": 16,
+    "sample_rate": 125
+}
